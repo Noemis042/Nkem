@@ -2,79 +2,852 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#061b16">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#061710">
 <title>For Nkem 💚</title>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 
 <style>
-:root {
-    --green: #0b382b;
-    --deep: #04130f;
-    --gold: #d8b879;
-    --cream: #f3ead8;
-    --muted: #b6b7a9;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+:root {
+  --bg: #061710;
+  --green: #103d2d;
+  --gold: #d9bd80;
+  --cream: #f5eddb;
+  --muted: #b6c0b5;
 }
 
 html { scroll-behavior: smooth; }
 
 body {
-    background: var(--deep);
-    color: var(--cream);
-    font-family: 'DM Sans', sans-serif;
-    overflow-x: hidden;
+  background: var(--bg);
+  color: var(--cream);
+  font-family: 'DM Sans', sans-serif;
+  overflow-x: hidden;
 }
 
 #stars {
-    position: fixed;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    z-index: -2;
-    pointer-events: none;
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  pointer-events: none;
 }
-
-body::before {
-    content: "";
-    position: fixed;
-    inset: 0;
-    background:
-      radial-gradient(ellipse at 15% 15%, rgba(18,91,65,.25), transparent 45%),
-      radial-gradient(ellipse at 85% 70%, rgba(119,91,39,.12), transparent 45%);
-    z-index: -1;
-    pointer-events: none;
-}
-
-a { color: inherit; text-decoration: none; }
 
 section {
-    padding: 100px 22px;
-    max-width: 1100px;
-    margin: auto;
-}
-
-.eyebrow {
-    color: var(--gold);
-    letter-spacing: 5px;
-    text-transform: uppercase;
-    font-size: 10px;
-    text-align: center;
-    margin-bottom: 18px;
+  max-width: 1000px;
+  margin: auto;
+  padding: 85px 22px;
 }
 
 h1, h2, h3 {
-    font-family: 'Cormorant Garamond', serif;
-    font-weight: 500;
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 500;
 }
 
 h2 {
-    text-align: center;
-    font-size: clamp(38px, 7vw
+  text-align: center;
+  font-size: clamp(40px, 8vw, 65px);
+}
+
+.eyebrow {
+  color: var(--gold);
+  font-size: 10px;
+  letter-spacing: 5px;
+  text-align: center;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+}
+
+.intro {
+  color: var(--muted);
+  text-align: center;
+  line-height: 1.9;
+  max-width: 550px;
+  margin: 20px auto 40px;
+  font-size: 14px;
+}
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 25px;
+  position: relative;
+}
+
+.hero h1 {
+  font-size: clamp(85px, 18vw, 155px);
+  line-height: 1;
+  background: linear-gradient(120deg, #fff4d5, #d9bd80, #fff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.hero-sub {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(23px, 5vw, 34px);
+  font-style: italic;
+  color: #d2d8ca;
+  margin-top: 15px;
+}
+
+.gold-line {
+  width: 65px;
+  height: 1px;
+  background: var(--gold);
+  margin: 28px auto;
+}
+
+.hero-description {
+  color: var(--muted);
+  max-width: 420px;
+  line-height: 2;
+  font-size: 13px;
+}
+
+.scroll {
+  position: absolute;
+  bottom: 30px;
+  color: var(--gold);
+  letter-spacing: 4px;
+  font-size: 10px;
+  animation: float 2s infinite;
+}
+
+@keyframes float {
+  50% { transform: translateY(8px); }
+}
+
+.glass {
+  background: rgba(255,255,255,.045);
+  border: 1px solid rgba(217,189,128,.2);
+  border-radius: 22px;
+  padding: 30px;
+  backdrop-filter: blur(12px);
+}
+
+.music {
+  width: min(430px, 100%);
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 35px;
+  padding: 17px;
+}
+
+.album {
+  width: 55px;
+  height: 55px;
+  background: linear-gradient(135deg, #174b35, #b18b4d);
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  font-size: 24px;
+}
+
+.music-info { flex: 1; }
+
+.music-info h3 {
+  font-size: 23px;
+}
+
+.music-info p {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+#playBtn {
+  background: transparent;
+  color: var(--gold);
+  border: 1px solid var(--gold);
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  font-size: 17px;
+}
+
+#musicStatus {
+  color: var(--muted);
+  font-size: 10px;
+  margin-top: 12px;
+}
+
+.about {
+  max-width: 720px;
+  margin: auto;
+  text-align: center;
+}
+
+.about h3 {
+  color: var(--gold);
+  font-size: 38px;
+  margin-bottom: 18px;
+}
+
+.about p {
+  color: #c9d0c4;
+  line-height: 2;
+  font-size: 14px;
+}
+    /* LOVE LETTER */
+
+.envelope {
+  max-width: 330px;
+  height: 190px;
+  margin: 35px auto;
+  background: linear-gradient(135deg, #174b37, #0b291e);
+  border: 1px solid var(--gold);
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: .4s;
+}
+
+.envelope:hover {
+  transform: translateY(-7px);
+}
+
+.envelope span {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 30px;
+  color: var(--gold);
+}
+
+.hint {
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-align: center;
+}
+
+.letter {
+  display: none;
+  max-width: 650px;
+  margin: 25px auto;
+}
+
+.letter.open {
+  display: block;
+  animation: reveal .7s ease;
+}
+
+@keyframes reveal {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.letter h3 {
+  color: var(--gold);
+  font-size: 35px;
+  margin-bottom: 20px;
+}
+
+.letter p {
+  color: #d1d5ca;
+  line-height: 2;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+/* REPTILE DIARIES */
+
+.diary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 16px;
+}
+
+.diary-card {
+  background: rgba(16,61,45,.5);
+  border: 1px solid rgba(217,189,128,.17);
+  padding: 25px;
+  border-radius: 18px;
+  transition: .3s;
+}
+
+.diary-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--gold);
+}
+
+.diary-card .emoji {
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+.diary-card h3 {
+  color: var(--gold);
+  font-size: 27px;
+  margin-bottom: 10px;
+}
+
+.diary-card p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* GALLERY */
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.photo {
+  height: 220px;
+  border: 1px dashed rgba(217,189,128,.5);
+  border-radius: 17px;
+  position: relative;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: rgba(255,255,255,.025);
+}
+
+.photo span {
+  color: var(--gold);
+  font-size: 30px;
+}
+
+.photo p {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.photo input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+}
+
+.photo img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* COUNTDOWN */
+
+.countdown-card {
+  max-width: 700px;
+  margin: auto;
+  text-align: center;
+}
+
+.countdown {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-top: 30px;
+}
+
+.time {
+  background: rgba(255,255,255,.04);
+  border: 1px solid rgba(217,189,128,.2);
+  border-radius: 13px;
+  padding: 17px 5px;
+}
+
+.time strong {
+  display: block;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(27px, 7vw, 45px);
+  color: var(--gold);
+}
+
+.time span {
+  color: var(--muted);
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+footer {
+  text-align: center;
+  padding: 65px 20px;
+  border-top: 1px solid rgba(217,189,128,.15);
+}
+
+footer h2 {
+  color: var(--gold);
+  font-size: 45px;
+}
+
+footer p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 2;
+  margin-top: 15px;
+}
+
+.heart {
+  color: #e3a58a;
+}
+
+@media(max-width: 480px) {
+  section { padding: 70px 18px; }
+  .glass { padding: 23px; }
+  .photo { height: 180px; }
+  .countdown { gap: 6px; }
+}
+</style>
+</head>
+
+<body>
+
+<canvas id="stars"></canvas>
+
+<header class="hero">
+
+  <p class="eyebrow">A little universe of its own</p>
+
+  <h1>Nkem.</h1>
+
+  <p class="hero-sub">My favourite kind of beautiful chaos.</p>
+
+  <div class="gold-line"></div>
+
+  <p class="hero-description">
+    Somewhere between your stubbornness, your drama,
+    your laughter and that beautiful heart of yours,
+    I found a place I never want to leave.
+  </p>
+
+  <div class="glass music">
+
+    <div class="album">♫</div>
+
+    <div class="music-info">
+      <h3>Those Eyes</h3>
+      <p>New West · A song for you</p>
+    </div>
+
+    <button id="playBtn">▶</button>
+
+  </div>
+
+  <p id="musicStatus">Tap play and let the music do its thing. 💚</p>
+
+  <audio id="song" loop preload="metadata">
+    <source src="those-eyes.mp3" type="audio/mpeg">
+  </audio>
+
+  <div class="scroll">SCROLL TO EXPLORE ↓</div>
+
+</header>
+
+<section>
+
+  <p class="eyebrow">The girl behind my smile</p>
+  <h2>One of a kind.</h2>
+
+  <p class="intro">
+    If someone asked me to describe you, I would probably
+    need a whole book. But let me try.
+  </p>
+
+  <div class="glass about">
+
+    <h3>My sweet reptile. 🦎</h3>
+
+    <p>
+      Sweet enough to make my day, stubborn enough to test
+      my patience, and dramatic enough to deserve her own
+      television series.
+      <br><br>
+      You're a beautiful combination of things I cannot
+      always explain. You make ordinary moments feel special,
+      and even from miles away, you have a way of making
+      your presence felt.
+      <br><br>
+      And yes, you're still a reptile. Don't let this
+      romantic website make you forget that. 😂💚
+    </p>
+
+  </div>
+
+</section>
+ <section>
+
+  <p class="eyebrow">Something from my heart</p>
+  <h2>A letter for you.</h2>
+
+  <p class="intro">
+    There's something I want you to read.
+    Open it, my love.
+  </p>
+
+  <div class="envelope" id="envelope">
+    <span>For Nkem 💌</span>
+  </div>
+
+  <p class="hint">TAP THE LETTER TO OPEN</p>
+
+  <div class="glass letter" id="letter">
+
+    <h3>Dear Nkem,</h3>
+
+    <p>
+      I know distance isn't always easy. Sometimes I wish
+      I could skip the calls, the waiting and the counting
+      of days, and simply have you right here beside me.
+    </p>
+
+    <p>
+      But even with the distance, I want you to know that
+      you're someone I genuinely cherish. I love the little
+      things about you, even the ones that make me shake
+      my head and wonder what I got myself into. 😂
+    </p>
+
+    <p>
+      I hope you never doubt how special you are to me.
+      I want us to keep laughing, growing, learning each
+      other and making memories worth looking back on.
+    </p>
+
+    <p>
+      Until the distance becomes a memory, remember that
+      someone over here is smiling because of you.
+    </p>
+
+    <p style="color:#d9bd80;font-family:serif;font-size:25px">
+      Yours, always. 💚
+    </p>
+
+  </div>
+
+</section>
+
+<section>
+
+  <p class="eyebrow">A highly classified report</p>
+  <h2>Reptile Diaries. 🦎</h2>
+
+  <p class="intro">
+    An official investigation into the mysterious
+    creature known as Nkem.
+  </p>
+
+  <div class="diary-grid">
+
+    <div class="diary-card">
+      <div class="emoji">😂</div>
+      <h3>Drama Queen</h3>
+      <p>Can turn a normal Tuesday into a full season finale.</p>
+    </div>
+
+    <div class="diary-card">
+      <div class="emoji">🦎</div>
+      <h3>Sweet Reptile</h3>
+      <p>Looks innocent. Has a suspicious amount of stubbornness.</p>
+    </div>
+
+    <div class="diary-card">
+      <div class="emoji">💚</div>
+      <h3>Green Queen</h3>
+      <p>Has a soft spot for green and somehow makes it look better.</p>
+    </div>
+
+    <div class="diary-card">
+      <div class="emoji">❤️</div>
+      <h3>My Person</h3>
+      <p>Despite all the wahala, still one of my favourite humans.</p>
+    </div>
+
+  </div>
+
+</section>
+
+<section>
+
+  <p class="eyebrow">Little pieces of forever</p>
+  <h2>Our memories.</h2>
+
+  <p class="intro">
+    Add your favourite pictures together.
+    A collection of moments worth keeping.
+  </p>
+
+  <div class="gallery">
+
+    <label class="photo">
+      <span>＋</span>
+      <p>Our favourite picture</p>
+      <input type="file" accept="image/*">
+    </label>
+
+    <label class="photo">
+      <span>＋</span>
+      <p>A beautiful memory</p>
+      <input type="file" accept="image/*">
+    </label>
+
+    <label class="photo">
+      <span>＋</span>
+      <p>That smile of yours</p>
+      <input type="file" accept="image/*">
+    </label>
+
+    <label class="photo">
+      <span>＋</span>
+      <p>One for the memories</p>
+      <input type="file" accept="image/*">
+    </label>
+
+  </div>
+
+</section>
+
+<section>
+
+  <p class="eyebrow">Until the next embrace</p>
+  <h2>One day closer.</h2>
+
+  <div class="glass countdown-card">
+
+    <p class="intro">
+      The distance is temporary. The memories we're
+      yet to make are waiting for us.
+    </p>
+
+    <div class="countdown" id="countdown">
+
+      <div class="time">
+        <strong id="days">--</strong>
+        <span>DAYS</span>
+      </div>
+
+      <div class="time">
+        <strong id="hours">--</strong>
+        <span>HOURS</span>
+      </div>
+
+      <div class="time">
+        <strong id="minutes">--</strong>
+        <span>MINUTES</span>
+      </div>
+
+      <div class="time">
+        <strong id="seconds">--</strong>
+        <span>SECONDS</span>
+      </div>
+
+    </div>
+
+    <p class="intro" id="countdownNote">
+      Our next meeting deserves its own countdown.
+    </p>
+
+  </div>
+
+</section>
+
+<footer>
+
+  <p class="eyebrow">Made with love and a little madness</p>
+
+  <h2>Always Nkem.</h2>
+
+  <p>
+    No matter the distance, you have a special place
+    in my heart.
+    <br><br>
+    Made by your favourite human. <span class="heart">♥</span>
+  </p>
+
+</footer>
+
+<script>
+
+/* ANIMATED STARS */
+
+const canvas = document.getElementById("stars");
+const ctx = canvas.getContext("2d");
+
+let stars = [];
+
+function resize() {
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+
+  stars = [];
+
+  for (let i = 0; i < 110; i++) {
+    stars.push({
+      x: Math.random() * canvas.width,
+      y: Math.random() * canvas.height,
+      size: Math.random() * 1.5 + .3,
+      alpha: Math.random(),
+      speed: Math.random() * .01 + .003
+    });
+  }
+}
+
+function animateStars() {
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  stars.forEach(s => {
+    s.alpha += s.speed;
+
+    if (s.alpha > 1 || s.alpha < .1) {
+      s.speed *= -1;
+    }
+
+    ctx.beginPath();
+    ctx.arc(s.x, s.y, s.size, 0, Math.PI * 2);
+    ctx.fillStyle = `rgba(236,211,153,${s.alpha})`;
+    ctx.fill();
+  });
+
+  requestAnimationFrame(animateStars);
+}
+
+window.addEventListener("resize", resize);
+resize();
+animateStars();
+
+
+/* MUSIC PLAYER */
+
+const song = document.getElementById("song");
+const playBtn = document.getElementById("playBtn");
+const status = document.getElementById("musicStatus");
+
+playBtn.addEventListener("click", async () => {
+
+  if (song.paused) {
+    try {
+      await song.play();
+      playBtn.textContent = "Ⅱ";
+      status.textContent = "Now playing: Those Eyes 💚";
+    } catch (e) {
+      status.textContent =
+        "Music unavailable. Check that those-eyes.mp3 is uploaded.";
+    }
+  } else {
+    song.pause();
+    playBtn.textContent = "▶";
+    status.textContent = "Music paused. ♡";
+  }
+
+});
+
+
+/* LOVE LETTER */
+
+document.getElementById("envelope").addEventListener("click", () => {
+
+  const letter = document.getElementById("letter");
+
+  letter.classList.toggle("open");
+
+  document.querySelector("#envelope span").textContent =
+    letter.classList.contains("open")
+    ? "Opened with love 💚"
+    : "For Nkem 💌";
+
+  if (letter.classList.contains("open")) {
+    letter.scrollIntoView({
+      behavior: "smooth",
+      block: "center"
+    });
+  }
+
+});
+
+
+/* PHOTO PREVIEWS */
+
+document.querySelectorAll(".photo input").forEach(input => {
+
+  input.addEventListener("change", function() {
+
+    const file = this.files[0];
+    if (!file) return;
+
+    const reader = new FileReader();
+
+    reader.onload = e => {
+
+      const box = this.parentElement;
+
+      let img = box.querySelector("img");
+
+      if (!img) {
+        img = document.createElement("img");
+        box.appendChild(img);
+      }
+
+      img.src = e.target.result;
+      box.querySelector("span").style.display = "none";
+      box.querySelector("p").style.display = "none";
+
+    };
+
+    reader.readAsDataURL(file);
+
+  });
+
+});
+
+
+/* COUNTDOWN */
+
+/* Change this to your actual next meeting date. */
+
+const meetingDate = new Date("2027-03-20T12:00:00");
+
+function updateCountdown() {
+
+  const diff = meetingDate - new Date();
+
+  if (diff <= 0) {
+    document.getElementById("countdown").innerHTML =
+      "<h3 style='grid-column:1/-1;color:#d9bd80'>It's time! 💚</h3>";
+
+    document.getElementById("countdownNote").textContent =
+      "The wait is over.";
+
+    return;
+  }
+
+  document.getElementById("days").textContent =
+    Math.floor(diff / 86400000);
+
+  document.getElementById("hours").textContent =
+    Math.floor(diff / 3600000) % 24;
+
+  document.getElementById("minutes").textContent =
+    Math.floor(diff / 60000) % 60;
+
+  document.getElementById("seconds").textContent =
+    Math.floor(diff / 1000) % 60;
+
+}
+
+updateCountdown();
+setInterval(updateCountdown, 1000);
+
+</script>
+
+</body>
+        </html>
